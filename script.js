@@ -88,7 +88,7 @@ async function handleFormarCorazon() {
     await animateHeartTerminal();
     
     // Show final message
-    loverNameSpan.textContent = ', Sofía! ♥';
+    loverNameSpan.textContent = ', Feliz navidad mi love ♥';
     finalMessage.classList.remove('hidden');
     
     isAnimating = false;
